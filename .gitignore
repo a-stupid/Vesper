@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+src/lua
+src/luac
+build/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
